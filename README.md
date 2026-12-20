@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Fathurrahman Naufal</h1>
-<h3 align="center">I am a santri at Pondok Modern Darussalam Gontor with a multidisciplinary focus on software engineering and visual creation. On the technical side, I build fullstack web applications (React, TypeScript, Laravel, ElysiaJS) and native Android apps (Kotlin, Jetpack Compose), while on the creative side I work across graphic design and 3D modeling. Bridging engineering discipline with visual craft allows me to turn real-world needs into functional, thoughtfully designed digital solutions.</h3>
+<h3 align="center">I am a mahasantri at university of Darussalam Gontor with a multidisciplinary focus on software engineering and visual creation. On the technical side, I build fullstack web applications (React, TypeScript, Laravel, ElysiaJS) and native Android apps (Kotlin, Jetpack Compose), while on the creative side I work across graphic design and 3D modeling. Bridging engineering discipline with visual craft allows me to turn real-world needs into functional, thoughtfully designed digital solutions.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=fathurnaufal24&label=Profile%20views&color=0e75b6&style=flat" alt="fathurnaufal24" /> </p>
 
